@@ -31,8 +31,8 @@
   --bg: #070c11;
   --bg-rgb: 7, 12, 17;
   --bg-soft: #0a1118;
-  --surface: rgba(255, 255, 255, 0.035);
-  --surface-raised: rgba(255, 255, 255, 0.055);
+  --surface: rgba(255, 255, 255, 0.06);
+  --surface-raised: rgba(255, 255, 255, 0.09);
   --surface-solid: #0e1821;
   --text: #eef6f4;
   --muted: #94a6a3;
@@ -1800,7 +1800,6 @@ main,
   --flight-glow: rgba(94, 234, 212, 0.26);
   --flight-plane: #f8ffff;
   position: relative;
-  z-index: 1;
   height: 1px;
   pointer-events: none;
 }
